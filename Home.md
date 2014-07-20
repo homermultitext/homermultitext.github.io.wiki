@@ -3,7 +3,7 @@ This wiki is for notes about in-progress work on the technical design of the Hom
 
 ##Current topics##
 
-- aligning analytical data with editions
+- [aligning analytical data with editions](Analytical-editions)
 - generating [multiple editions from source of TEI diplomatic edition](Multiple-editions)
 
 ##Standard references##
