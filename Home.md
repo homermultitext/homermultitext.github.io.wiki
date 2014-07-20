@@ -1,6 +1,11 @@
 This wiki is for notes about in-progress work on the technical design of the Homer Multitext project.
 
 
+##Current topics##
+
+- aligning analytical data with editions
+- generating multiple editions from source of TEI diplomatic edition
+
 ##Standard references##
 
 - The [Homer Multlitext project website](http://www.homermultitext.org/)
