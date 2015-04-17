@@ -1,4 +1,5 @@
-This wiki is for notes and discussion about in-progress work on the technical design of the Homer Multitext project.  As questions are resolved, material here may migrate to the official documentation on the HMT web site.
+This wiki is for notes and discussion about in-progress work on the technical design of the Homer Multitext project.  As questions are resolved, material here is migrating to more permanent homes in the homermultitext.github.io domain.
+
 
 
 
