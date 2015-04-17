@@ -6,8 +6,6 @@ This wiki is for notes and discussion about in-progress work on the technical de
 ##Current topics##
 
 
-
-- [identifying lexical entities](Lexical-entities)
 - accounting for [Byzantine orthography in tokenization](Byzantine-orthography)
 - [aligning analytical data with editions](Analytical-editions)
 
